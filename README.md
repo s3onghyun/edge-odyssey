@@ -433,6 +433,10 @@ Flags (one run only, not saved): `--display main|all|follow|<index>|<name>`, `--
 ./test.sh       # Swift Testing: exact timing, no jumps on re-apply, sprite timing, focus-mode layout, timer modes and time adjustment, history totals, every translation, update-notice rules
 ```
 
+**Contributing.** Start with a [good first issue](https://github.com/s3onghyun/edge-odyssey/issues?q=is%3Aopen+label%3A%22good+first+issue%22): comment to claim it and
+the maintainer assigns it to you. Translation fixes need no Mac, since CI builds and tests every
+pull request on macOS. Setup, rules and what CI checks: [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 | Path | License | What |
 |---|---|---|
 | `Sources/` | MIT | The app (AppKit, SwiftUI windows, Core Animation) |

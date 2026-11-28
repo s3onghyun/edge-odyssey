@@ -366,6 +366,10 @@ APP="/Applications/Edge Odyssey.app/Contents/MacOS/EdgeOdyssey"
 ./test.sh       # Swift Testing: 정확한 시각, 다시 걸어도 튀지 않음, 스프라이트 박자, 집중 모드 배치, 타이머 모드와 시간 조절, 기록 합계, 모든 번역, 업데이트 알림 규칙
 ```
 
+**기여하기.** [good first issue](https://github.com/s3onghyun/edge-odyssey/issues?q=is%3Aopen+label%3A%22good+first+issue%22)부터 시작해 보세요. 댓글로 맡겠다고 남기면
+메인테이너가 담당자로 지정합니다. 번역 수정은 Mac이 없어도 됩니다(CI가 모든 PR을 macOS에서 빌드하고
+테스트합니다). 준비, 규칙, CI가 확인하는 것은 [`CONTRIBUTING.md`](CONTRIBUTING.md)에 있습니다.
+
 | 경로 | 라이선스 | 내용 |
 |---|---|---|
 | `Sources/` | MIT | 앱(AppKit, SwiftUI 창, Core Animation) |
