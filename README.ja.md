@@ -358,6 +358,10 @@ APP="/Applications/Edge Odyssey.app/Contents/MacOS/EdgeOdyssey"
 ./test.sh       # Swift Testing：正確なタイミング、かけ直しても跳ばない、スプライトのテンポ、集中モードのレイアウト、タイマーモードと時間の調整、記録の合計、すべての訳、アップデート通知のルール
 ```
 
+**協力するには。** まず [good first issue](https://github.com/s3onghyun/edge-odyssey/issues?q=is%3Aopen+label%3A%22good+first+issue%22) から。コメントで担当を申し出ると、
+メンテナーがアサインします。訳の修正に Mac は要りません（CI がすべてのプルリクエストを macOS でビルドしテストします）。
+準備、ルール、CI の確認内容は [`CONTRIBUTING.md`](CONTRIBUTING.md) にあります。
+
 | パス | ライセンス | 内容 |
 |---|---|---|
 | `Sources/` | MIT | アプリ（AppKit、SwiftUI のウインドウ、Core Animation） |

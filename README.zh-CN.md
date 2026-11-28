@@ -328,6 +328,10 @@ APP="/Applications/Edge Odyssey.app/Contents/MacOS/EdgeOdyssey"
 ./test.sh       # Swift Testing：精确计时、重新应用时不跳动、精灵节奏、专注模式布局、计时模式和时间调整、记录合计、每一条翻译、更新提示规则
 ```
 
+**参与贡献。** 从 [good first issue](https://github.com/s3onghyun/edge-odyssey/issues?q=is%3Aopen+label%3A%22good+first+issue%22) 开始：留言认领，维护者会把它分配给你。
+修改翻译不需要 Mac（CI 会在 macOS 上构建并测试每个拉取请求）。准备工作、规则和 CI 检查的内容见
+[`CONTRIBUTING.md`](CONTRIBUTING.md)。
+
 | 路径 | 许可 | 内容 |
 |---|---|---|
 | `Sources/` | MIT | 应用（AppKit、SwiftUI 窗口、Core Animation） |
