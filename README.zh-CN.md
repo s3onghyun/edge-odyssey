@@ -23,7 +23,7 @@ Claude Code 需要你时，屏幕边缘会轻轻发光。</p>
 > 本文由 AI 辅助翻译，欢迎指正（[翻译反馈](https://github.com/s3onghyun/edge-odyssey/issues/new?template=translation.yml)）。项目本身由作者在 AI 编程助手协助下编写，美术也是用代码绘制的原创作品（见 [`PROVENANCE.md`](PROVENANCE.md)）。
 
 **安装**（macOS 13 及以上，Apple 芯片或 Intel）：从 [Releases](https://github.com/s3onghyun/edge-odyssey/releases/latest)
-下载 ZIP，解压后把 **Edge Odyssey** 拖进“应用程序”，或者用 Homebrew：`brew install --cask s3onghyun/tap/edge-odyssey`。应用使用 Developer ID 签名并经过 Apple 公证，像其他应用一样直接打开
+下载 ZIP，解压后把 **Edge Odyssey** 拖进“应用程序”，或者用 Homebrew 安装（见 [Homebrew](#homebrew)）。应用使用 Developer ID 签名并经过 Apple 公证，像其他应用一样直接打开
 （见[首次打开](#首次打开)）。界面支持简体中文、English、한국어、日本語，切换无需重启（[语言](#语言)）。
 
 - **边缘上的番茄钟。** 专注 25 分钟，休息 5 分钟，每第四次休息是长休息。奥德修斯在边缘上的位置就是
@@ -68,11 +68,13 @@ mv "Edge Odyssey.app" /Applications/
 ### Homebrew
 
 ```sh
+brew trust s3onghyun/tap        # 只需一次（Homebrew 6.0 及以上）
 brew install --cask s3onghyun/tap/edge-odyssey
 ```
 
-用 `brew upgrade --cask edge-odyssey` 更新。
-Homebrew 7 起，其他 tap 里的 cask 要先信任（trust）才会加载。像上面那样用完整名称安装，会自动信任这一个 cask。想在安装前用 `brew info --cask s3onghyun/tap/edge-odyssey` 查看，请先运行 `brew trust --cask s3onghyun/tap/edge-odyssey`。
+用 `brew upgrade --cask s3onghyun/tap/edge-odyssey` 更新。
+
+从 Homebrew 6.0 起，非官方 tap 必须先信任（trust）才能使用。如果你在那之前就已安装，请运行一次 `brew trust s3onghyun/tap`；否则 `brew upgrade` 会悄悄跳过这个应用，`brew upgrade --cask edge-odyssey` 会报 "untrusted tap" 错误。
 
 ### 首次打开
 

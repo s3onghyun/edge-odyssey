@@ -21,7 +21,7 @@
 <p align="center"><sub>25분 한 바퀴를 75배속으로, 앱 자체 창만 녹화했습니다. 화면 전체와, 오디세우스를 따라가는 돋보기.</sub></p>
 
 **설치** (macOS 13 이상, Apple silicon 또는 Intel): [Releases](https://github.com/s3onghyun/edge-odyssey/releases/latest)에서
-ZIP을 받아 풀고 **Edge Odyssey**를 응용 프로그램 폴더로 옮기세요. Homebrew로는 `brew install --cask s3onghyun/tap/edge-odyssey`입니다. Developer ID로 서명하고
+ZIP을 받아 풀고 **Edge Odyssey**를 응용 프로그램 폴더로 옮기세요. Homebrew로 설치하려면 [Homebrew](#homebrew)를 보세요. Developer ID로 서명하고
 Apple 공증을 받아서 다른 앱처럼 바로 열립니다([처음 실행](#처음-실행)).
 
 - **가장자리 뽀모도로.** 집중 25분, 휴식 5분, 네 번째 휴식은 깁니다. 오디세우스의 위치가 곧
@@ -74,13 +74,15 @@ mv "Edge Odyssey.app" /Applications/
 ### Homebrew
 
 ```sh
+brew trust s3onghyun/tap        # 한 번만 (Homebrew 6.0 이상)
 brew install --cask s3onghyun/tap/edge-odyssey
 ```
 
-`brew upgrade --cask edge-odyssey`로 업데이트합니다.
-Homebrew 7부터는 다른 tap의 cask를 신뢰(trust)해야 읽습니다. 위처럼 전체 이름으로 설치하면 이 cask 하나를
-저절로 신뢰합니다. 설치 전에 `brew info --cask s3onghyun/tap/edge-odyssey`로 먼저 보려면
-`brew trust --cask s3onghyun/tap/edge-odyssey`를 먼저 실행하세요.
+`brew upgrade --cask s3onghyun/tap/edge-odyssey`로 업데이트합니다.
+
+Homebrew 6.0부터 Homebrew 공식이 아닌 tap은 trust해야 쓸 수 있습니다. 그 전에 설치했다면 한 번만
+`brew trust s3onghyun/tap`을 실행하세요. 하지 않으면 `brew upgrade`는 이 앱을 말없이 건너뛰고,
+`brew upgrade --cask edge-odyssey`는 "untrusted tap" 에러를 냅니다.
 
 ### 처음 실행
 
