@@ -22,7 +22,7 @@ session passes, and the edge glows when Claude Code needs you.</p>
 
 **Install** (macOS 13+, Apple silicon or Intel): download the ZIP from
 [Releases](https://github.com/s3onghyun/edge-odyssey/releases/latest), unzip it and move
-**Edge Odyssey** to Applications, or run `brew install --cask s3onghyun/tap/edge-odyssey`. It is signed with a Developer ID and
+**Edge Odyssey** to Applications, or install it with [Homebrew](#homebrew). It is signed with a Developer ID and
 notarized by Apple, so it opens like any other app ([First launch](#first-launch)). The app speaks English, 한국어, 日本語 and 简体中文
 ([Languages](#languages)).
 
@@ -80,13 +80,15 @@ mv "Edge Odyssey.app" /Applications/
 ### Homebrew
 
 ```sh
+brew trust s3onghyun/tap        # once (Homebrew 6.0+)
 brew install --cask s3onghyun/tap/edge-odyssey
 ```
 
-`brew upgrade --cask edge-odyssey` updates it.
-Homebrew 7 and later load casks from other taps only once you trust them; installing by the full
-name, as above, trusts this one cask by itself. To look at it first with
-`brew info --cask s3onghyun/tap/edge-odyssey`, run `brew trust --cask s3onghyun/tap/edge-odyssey` before it.
+`brew upgrade --cask s3onghyun/tap/edge-odyssey` updates it.
+
+Since Homebrew 6.0, non-official taps must be trusted. If you installed before that, run
+`brew trust s3onghyun/tap` once; otherwise `brew upgrade` silently skips this app and
+`brew upgrade --cask edge-odyssey` fails with "untrusted tap".
 
 ## Control from anywhere
 

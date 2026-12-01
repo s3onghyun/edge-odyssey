@@ -23,7 +23,7 @@
 > この日本語訳は AI の補助によるものです。修正を歓迎します（[翻訳の報告](https://github.com/s3onghyun/edge-odyssey/issues/new?template=translation.yml)）。作者が AI コーディング支援（Claude Code など）を使って作りました。絵もコードで描いたオリジナルです（[`PROVENANCE.md`](PROVENANCE.md)）。
 
 **インストール**（macOS 13 以降、Apple シリコンまたは Intel）：[Releases](https://github.com/s3onghyun/edge-odyssey/releases/latest)
-から ZIP をダウンロードして展開し、**Edge Odyssey** を「アプリケーション」に移します。Homebrew なら `brew install --cask s3onghyun/tap/edge-odyssey` です。Developer ID で署名し Apple の公証を受けているため、
+から ZIP をダウンロードして展開し、**Edge Odyssey** を「アプリケーション」に移します。Homebrew の場合は [Homebrew](#homebrew) を見てください。Developer ID で署名し Apple の公証を受けているため、
 ほかのアプリと同じようにそのまま開けます（[初回起動](#初回起動)）。表示言語は日本語、English、한국어、
 简体中文で、再起動なしで切り替えられます（[言語](#言語)）。
 
@@ -73,13 +73,15 @@ mv "Edge Odyssey.app" /Applications/
 ### Homebrew
 
 ```sh
+brew trust s3onghyun/tap        # 一度だけ (Homebrew 6.0 以降)
 brew install --cask s3onghyun/tap/edge-odyssey
 ```
 
-`brew upgrade --cask edge-odyssey` で更新します。
-Homebrew 7 以降は、ほかの tap の cask を信頼（trust）するまで読み込みません。上のようにフルネームで
-インストールすると、この cask だけが自動で信頼されます。インストール前に `brew info --cask s3onghyun/tap/edge-odyssey`
-で確かめたいときは、先に `brew trust --cask s3onghyun/tap/edge-odyssey` を実行してください。
+`brew upgrade --cask s3onghyun/tap/edge-odyssey` で更新します。
+
+Homebrew 6.0 以降、公式ではない tap は信頼（trust）しないと使えません。それより前にインストールしていた場合は、
+`brew trust s3onghyun/tap` を一度だけ実行してください。実行しないと `brew upgrade` はこのアプリを何も言わずに飛ばし、
+`brew upgrade --cask edge-odyssey` は "untrusted tap" エラーになります。
 
 ### 初回起動
 

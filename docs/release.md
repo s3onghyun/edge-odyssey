@@ -158,6 +158,6 @@ hours is enough. Run phase 2 when the status is `Accepted`.
 
 - The app has no self-updater: the update notice only opens the release page, so moving from an
   ad-hoc build to a Developer ID build needs nothing special. Homebrew users get it with
-  `brew upgrade --cask edge-odyssey`.
+  `brew upgrade --cask s3onghyun/tap/edge-odyssey`.
 - After 0.6.2 is published, remove the "not notarized" caveat from the tap's
   `Casks/edge-odyssey.rb` in the same bump.
